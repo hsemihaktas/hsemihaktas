@@ -27,13 +27,13 @@
 ## About
 
 Mobile & Full-Stack Developer with 3+ years building production-ready
-cross-platform apps. I work mostly in **React Native and Expo**, and lately most
-of my time goes into **AI features inside real products** — shipping to the App
-Store and Google Play rather than stopping at a prototype.
+cross-platform apps. I work mostly in **React Native, Expo, and Flutter**, and
+lately most of my time goes into **AI features inside real products** — shipping
+to the App Store and Google Play rather than stopping at a prototype.
 
 - 🔭 Currently building — _AI-powered mobile apps with Google Gemini & on-device models_
 - 🌱 Currently learning — _computer vision, edge functions, and better model integration_
-- 💬 Ask me about — _React Native, Expo, TypeScript, Next.js, LLM integration, CI/CD_
+- 💬 Ask me about — _React Native, Expo, Flutter, TypeScript, Next.js, LLM integration, CI/CD_
 - ⚡ Fun fact — _I spent a whole sprint making one transition feel right. It was worth it._
 
 ---
@@ -43,6 +43,8 @@ Store and Google Play rather than stopping at a prototype.
 <p align="center">
 <img alt="React Native" src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=%2361DAFB">
 <img alt="Expo" src="https://img.shields.io/badge/Expo-1B1F2A?style=for-the-badge&logo=expo&logoColor=white">
+<img alt="Flutter" src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white">
+<img alt="Dart" src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white">
 <img alt="React Navigation" src="https://img.shields.io/badge/React_Navigation-2C5BB4?style=for-the-badge&logo=react&logoColor=%2361DAFB">
 <img alt="React" src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=%2361DAFB">
 <img alt="Next.js" src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white">
@@ -113,18 +115,18 @@ Store and Google Play rather than stopping at a prototype.
 <table>
   <tr>
     <td width="50%" valign="top" align="center">
+      <a href="https://github.com/hsemihaktas/SoftwarePersonaMobile" target="_blank" rel="noopener"><img src="assets/projects/cineshelf.webp" width="100%" alt="CineShelf"></a>
+      <h3>CineShelf</h3>
+      <p>Mobile TV &amp; movie catalog with live TVMaze API search, genre/sort filters, 3-state watchlist, 5-star ratings and dark mode.</p>
+      <p><code>Flutter</code> <code>Dart</code> <code>REST API</code></p>
+      <p><a href="https://github.com/hsemihaktas/SoftwarePersonaMobile" target="_blank" rel="noopener">GitHub ↗</a></p>
+    </td>
+    <td width="50%" valign="top" align="center">
       <a href="https://ataturk-history.vercel.app/" target="_blank" rel="noopener"><img src="assets/projects/ataturk-history.webp" width="100%" alt="Atatürk History"></a>
       <h3>Atatürk History</h3>
       <p>An interactive timeline of Atatürk's life and the early Turkish Republic.</p>
       <p><code>Next.js</code> <code>TailwindCSS</code> <code>Maps</code></p>
       <p><a href="https://ataturk-history.vercel.app/" target="_blank" rel="noopener">Visit ↗</a></p>
-    </td>
-    <td width="50%" valign="top" align="center">
-      <a href="https://loki-history.vercel.app/" target="_blank" rel="noopener"><img src="assets/projects/loki-history.webp" width="100%" alt="Loki History"></a>
-      <h3>Loki History</h3>
-      <p>A cinematic dive into Norse mythology with an interactive genealogy tree and parallax storytelling.</p>
-      <p><code>Next.js 16</code> <code>TailwindCSS 4</code></p>
-      <p><a href="https://loki-history.vercel.app/" target="_blank" rel="noopener">Visit ↗</a></p>
     </td>
   </tr>
 </table>
@@ -142,6 +144,11 @@ Store and Google Play rather than stopping at a prototype.
     </tr>
   </thead>
   <tbody>
+    <tr>
+      <td><b><a href="https://loki-history.vercel.app/" target="_blank" rel="noopener">Loki History</a></b></td>
+      <td>A cinematic dive into Norse mythology with an interactive genealogy tree and parallax storytelling</td>
+      <td>Next.js 16 · TailwindCSS 4</td>
+    </tr>
     <tr>
       <td><b>FaceRateMax AI</b></td>
       <td>On-device facial analysis and scoring with TensorFlow Lite — no server round trip</td>
