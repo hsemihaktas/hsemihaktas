@@ -26,15 +26,11 @@
 
 ## About
 
-Mobile & Full-Stack Developer with 3+ years building production-ready
-cross-platform apps. I work mostly in **React Native, Expo, and Flutter**, and
-lately most of my time goes into **AI features inside real products** — shipping
-to the App Store and Google Play rather than stopping at a prototype.
+I'm a computer engineering graduate based in Istanbul. I build mobile apps with **React Native, Expo and Flutter** and web applications with **TypeScript and Next.js**.
 
-- 🔭 Currently building — _AI-powered mobile apps with Google Gemini & on-device models_
-- 🌱 Currently learning — _computer vision, edge functions, and better model integration_
-- 💬 Ask me about — _React Native, Expo, Flutter, TypeScript, Next.js, LLM integration, CI/CD_
-- ⚡ Fun fact — _I spent a whole sprint making one transition feel right. It was worth it._
+I independently built **Effease**, an AI photo editor, and released it with a friend under the Repack Studio name. I also write about software using everyday examples on [Medium](https://medium.com/@semihaktas).
+
+I'm open to **React Native, frontend and full-stack roles**. [View my portfolio](https://hsemihaktas.vercel.app/) or [get in touch](mailto:hsemihaktas@gmail.com).
 
 ---
 
@@ -78,18 +74,16 @@ to the App Store and Google Play rather than stopping at a prototype.
 <table>
   <tr>
     <td width="50%" valign="top" align="center">
-      <a href="https://magpie-archive.vercel.app/" target="_blank" rel="noopener"><img src="assets/projects/magpie.webp" width="100%" alt="Magpie"></a>
-      <h3>Magpie</h3>
-      <p>Chrome extension + PWA to archive posts from Instagram, X and Threads into personal collections with tagging and comments.</p>
-      <p><code>Next.js</code> <code>Supabase</code> <code>Chrome Extension MV3</code></p>
-      <p><a href="https://magpie-archive.vercel.app/" target="_blank" rel="noopener">Visit ↗</a> &middot; <a href="https://github.com/hsemihaktas/Magpie" target="_blank" rel="noopener">GitHub ↗</a></p>
+      <img src="assets/projects/effease.webp" width="100%" alt="Effease">
+      <h3>Effease — AI Photo Studio</h3>
+      <p>I built this photo editor with React Native and the Gemini API. It was published on the App Store and Google Play.</p>
+      <p><code>React Native</code> <code>Expo</code> <code>Supabase</code></p>
     </td>
     <td width="50%" valign="top" align="center">
-      <a href="https://hsemihaktas.vercel.app/" target="_blank" rel="noopener"><img src="assets/projects/personal-website.webp" width="100%" alt="Personal website"></a>
-      <h3>Personal Website</h3>
-      <p>My portfolio and the place most of my side experiments end up.</p>
-      <p><code>Next.js</code> <code>TypeScript</code> <code>TailwindCSS</code></p>
-      <p><a href="https://hsemihaktas.vercel.app/" target="_blank" rel="noopener">Visit ↗</a></p>
+      <img src="assets/projects/encrypt-dairy.webp" width="100%" alt="Encrypt Diary">
+      <h3><a href="https://github.com/hsemihaktas/EncryptDiary">Encrypt Diary</a></h3>
+      <p>Privacy-first notes with AES-256 encryption via <code>expo-crypto</code> and key-based access control.</p>
+      <p><code>React Native</code> <code>Expo</code> <code>TypeScript</code></p>
     </td>
   </tr>
 </table>
@@ -97,17 +91,18 @@ to the App Store and Google Play rather than stopping at a prototype.
 <table>
   <tr>
     <td width="50%" valign="top" align="center">
-      <a href="https://play.google.com/store/apps/details?id=com.repackstudio.effease&amp;hl=tr" target="_blank" rel="noopener"><img src="assets/projects/effease.webp" width="100%" alt="Effease"></a>
-      <h3>Effease — AI Photo Studio</h3>
-      <p>AI photo editor with 50+ real-time transformations built on Google Gemini 2.5 Flash. Live on iOS, Android and web.</p>
-      <p><code>React Native</code> <code>Expo</code> <code>Supabase</code></p>
-      <p><a href="https://play.google.com/store/apps/details?id=com.repackstudio.effease&amp;hl=tr" target="_blank" rel="noopener">Google Play</a> &middot; <a href="https://apps.apple.com/tr/app/effease-ai-photo-studio/id6756782812?l=tr" target="_blank" rel="noopener">App Store</a></p>
+      <a href="https://github.com/hsemihaktas/Magpie" target="_blank" rel="noopener"><img src="assets/projects/magpie.webp" width="100%" alt="Magpie"></a>
+      <h3>Magpie</h3>
+      <p>Chrome extension and web app for saving and organizing social posts. The hosted demo is offline.</p>
+      <p><code>Next.js</code> <code>Supabase</code> <code>Chrome Extension MV3</code></p>
+      <p><a href="https://github.com/hsemihaktas/Magpie" target="_blank" rel="noopener">GitHub ↗</a></p>
     </td>
     <td width="50%" valign="top" align="center">
-      <img src="assets/projects/encrypt-dairy.webp" width="100%" alt="Encrypt Diary">
-      <h3>Encrypt Diary</h3>
-      <p>Privacy-first notes with AES-256 encryption via <code>expo-crypto</code> and key-based access control.</p>
-      <p><code>React Native</code> <code>Expo</code> <code>TypeScript</code></p>
+      <a href="https://hsemihaktas.vercel.app/" target="_blank" rel="noopener"><img src="assets/projects/personal-website.webp" width="100%" alt="Personal website"></a>
+      <h3>Personal Website</h3>
+      <p>A macOS-inspired portfolio with draggable windows, keyboard search and an interactive terminal.</p>
+      <p><code>Next.js</code> <code>TypeScript</code> <code>TailwindCSS</code></p>
+      <p><a href="https://hsemihaktas.vercel.app/" target="_blank" rel="noopener">Visit ↗</a> &middot; <a href="https://github.com/hsemihaktas/MacOS-Portfolio">GitHub ↗</a></p>
     </td>
   </tr>
 </table>
